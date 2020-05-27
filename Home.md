@@ -1,4 +1,4 @@
-![download](https://i.ibb.co/TTf6496/banner.png)
+![download](https://i.imgur.com/SqzfX9b.png)
 
 # Welcome to the DopeConvos Wiki!
 
