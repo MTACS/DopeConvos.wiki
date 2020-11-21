@@ -1,4 +1,4 @@
-![download](https://i.imgur.com/SqzfX9b.png)
+![download](https://i.ibb.co/pQ6hH70/banner.png)
 
 # Welcome to the DopeConvos Wiki!
 
@@ -53,11 +53,6 @@ libsparkcolourpicker - `https://sparkdev.me/repo`
 **Q: Is there any way to make the blurred backgrounds stay dark?**
 
 *A: Yes, Choose Consistent Dark for the blur style*
-
-
-**Q: I’ve imported my Preset but it’s not working**
-
-*A: The developer of ColorizeChat was kind enough to share his Presets for use in DopeConvos, follow his tutorial for getting Presets working fine: [Presets Tutorial](https://www.reddit.com/r/iOSthemes/comments/fpbmmx/discussion_colorizechat_import_setups_please_read/?utm_source=share&utm_medium=web2x)*
 
 
 ### For any other questions or concerns please follow me on Twitter: [ETHN](https://twitter.com/ethanwhited)
