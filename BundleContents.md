@@ -29,7 +29,7 @@ The bundle contains: chatdark.png, chatlight.png, convodark.png, convolight.png,
 * The colors.plist is used to obtain the keys for each color
 
 **info**
-> info.plist
+> Info.plist
 * The info.plist is used to obtain information like author, twitter
 * **author** is used to define the preset creator's name which will be presented inside the preset picker of DopeConvos settings
 * **twitter** is used to define the twitter handle of the person who created the preset
