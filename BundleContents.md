@@ -1,6 +1,6 @@
 The bundle contains: chatdark.png, chatlight.png, convodark.png, convolight.png, preset.plist, colors.plist, Info.plist
 
-**Note:** Not all of these items are required
+**Note:** Not all of these items are required. Items followed by a ★ are required
 
 ## Let's get started.
 
@@ -21,7 +21,7 @@ The bundle contains: chatdark.png, chatlight.png, convodark.png, convolight.png,
 * The Image used for convo background in Light Mode
 
 **preset**
-> preset.plist
+> preset.plist ★
 * The preset.plist is used to obtain the keys for each setting
 
 **colors**
@@ -29,7 +29,7 @@ The bundle contains: chatdark.png, chatlight.png, convodark.png, convolight.png,
 * The colors.plist is used to obtain the keys for each color
 
 **info**
-> Info.plist
+> Info.plist ★
 * The info.plist is used to obtain information like author, twitter
 * **author** is used to define the preset creator's name which will be presented inside the preset picker of DopeConvos settings
 * **twitter** is used to define the twitter handle of the person who created the preset
