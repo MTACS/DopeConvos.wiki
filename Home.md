@@ -10,8 +10,6 @@
 
 Cephei - `https://repo.chariz.com`
 
-libimagepicker - `https://repo.packix.com`
-
 libsparkcolourpicker - `https://sparkdev.me/repo`
 
 
