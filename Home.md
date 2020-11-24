@@ -12,6 +12,9 @@ Cephei - `https://repo.chariz.com`
 
 libsparkcolourpicker - `https://sparkdev.me/repo`
 
+**Q: Why can't I select images for chat background and conversations?**
+
+*A: This option was removed in versions 4.0 and higher. Large images caused preferences data to be corrupted, and was partially responsible for the previous presets being buggy. If you'd like a custom image, please refer here for more details.*
 
 **Q: I am installing it but nothing is showing up in settings**
 
