@@ -3,7 +3,7 @@
 
 ### Compiling a bundle as a theme
 
-`
+```
 ThemeName
     DEBIAN
         control
@@ -18,4 +18,4 @@ ThemeName
                     convolight.png
                     chatdark.png
                     chatlight.png
-`
+```
